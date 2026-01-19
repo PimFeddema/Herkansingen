@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="jouw naam">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Alle informatie over Ajax 1</title>
+
+    <link href="styles/style.css" rel="stylesheet">
+
+
+    <link rel="icon" type="image/svg+xml" href="images/Logo_AFC_Ajax_(1928-1991,_2025-).png">
+</head>
+
+
+
+<body>
+    <header>
+
+        <a href="index.html">
+            <img src="images/Logo_AFC_Ajax_(1928-1991,_2025-).png" alt="Ajax logo">
+        </a>
+
+
+        <div class="knoppen">
+            <button class="zoekicon">
+                <span class="rotated">⌕</span>
+            </button>
+
+            
+            <button id="hamburgermenu" aria-label="Menu openen">☰</button>
+            <button id="closemenu" aria-label="Menu sluiten">✕</button>
+        </div>
+
+        <nav class="menu" id="menu">
+            <ul>
+                <li><a href="#">Teams</a></li>
+                <li><a href="#">Club</a></li>
+                <li><a href="#">Fans</a></li>
+                <li><a href="#">Fanshop</a></li>
+                <li><a href="#">Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <h1 class="visually-hidden">Ajax</h1>
+
+
+        <img src="images/Ajaxeftal.png" alt="Ajax team foto">
+
+
+
+        <section class="blok1-team">
+
+            <div class="wedstrijden-header">
+                <h2>Wedstrijden</h2>
+                <p>&gt; Alle wedstrijden</p>
+            </div>
+
+            <nav class="komende-wedstrijden">
+                <ul>
+                    <li id="tab-komend" class="active">Komende wedstrijden</li>
+                    <li id="tab-uitslagen">Uitslagen</li>
+                </ul>
+            </nav>
+
+            <hr>
+
+            <div id="komend">
+                <div class="wedstrijd1">
+                    <div class="wedstrijd-info1">
+                        <p>UEFA Champions League</p>
+                        <p>Wo. 10 december 2025 18:45</p>
+                        <p><strong>Qarabag FK - Ajax</strong></p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="wedstrijd1">
+                    <div class="wedstrijd-info1">
+                        <p>Vriendenloterij Eredivisie</p>
+                        <p>Zo. 14 december 2025</p>
+                        <p><strong>Ajax - Feyenoord</strong></p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="wedstrijd1">
+                    <div class="wedstrijd-info1">
+                        <p>KNVB Beker</p>
+                        <p>Wo. 17 december 2025 18:45</p>
+                        <p><strong>Excelsior Maassluis - Ajax</strong></p>
+                    </div>
+                </div>
+
+                <hr>
+            </div>
+
+            <div id="uitslagen" style="display: none;">
+                <div class="wedstrijd1">
+                  <div class="wedstrijd-info1">
+                    <p>Eredivisie</p>
+                    <p>Zo. 1 december 2025</p>
+                    <p><strong>Ajax 3 - 1 PSV</strong></p>
+                  </div>
+                </div>
+              
+                <hr>
+              
+                <div class="wedstrijd1">
+                  <div class="wedstrijd-info1">
+                    <p>UEFA Champions League</p>
+                    <p>Wo. 4 december 2025</p>
+                    <p><strong>Ajax 2 - 2 Dortmund</strong></p>
+                  </div>
+                </div>
+              
+                <hr>
+              </div>
+
+        </section>
+
+
+        <!-- bron:chat -->
+
+        <section class="spelers-slider">
+            <h2>Spelers</h2>
+
+            <div class="slider-container">
+
+                <figure class="slide active fade slide-bouwman">
+                    <img src="images/bouwmanspeler.png" alt="Bouwman">
+                </figure>
+
+                <figure class="slide fade slide-bounida">
+                    <img src="images/bounidaspeler.png" alt="Bounida">
+                </figure>
+
+                <figure class="slide fade slide-klaassen">
+                    <img src="images/klaassenspeler.png" alt="Klaassen">
+                </figure>
+
+                <figure class="slide fade slide-mokio">
+                    <img src="images/mokiospeler.png" alt="Mokio">
+                </figure>
+
+                <button class="slider-prev" type="button">&#10094;</button>
+                <button class="slider-next" type="button">&#10095;</button>
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <footer>
+
+
+        <h2>Overzicht van alle pagina's</h2>
+
+        <section>
+            <h3>De club</h3>
+            <ul>
+                <li>Stadion</li>
+                <li>Organisatie</li>
+                <li>Historie</li>
+                <li>Jeugdopleiding</li>
+                <li>Ajax Coaching</li>
+
+            </ul>
+        </section>
+
+        <section>
+            <h3>Teams</h3>
+            <ul>
+                <li>Ajax 1</li>
+                <li>Jong Ajax</li>
+                <li>Ajax Vrouwen</li>
+            </ul>
+
+        </section>
+
+        <section>
+            <h3>Fancare</h3>
+            <ul>
+                <li>Contact</li>
+                <li>Laatste update via X</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Meer</h3>
+            <ul>
+                <li>Vacatures</li>
+                <li>Fanshop</li>
+                <li>Privacy</li>
+                <li>Disclaimer</li>
+                <li>Wijzigen</li>
+                <li>Webshop</li>
+                <li>Ticketing</li>
+
+            </ul>
+        </section>
+
+
+
+
+        <section class="footer-ajaxnieuws">
+            <h3>Ajax nieuws</h3>
+            <p>Schrijf je in en blijf op de hoogte.</p>
+            <button>Inschrijven</button>
+        </section>
+
+
+        <section class="footer-socials">
+            <h3>Social</h3>
+
+        </section>
+
+
+        <section class="footer-partners">
+            <h3>Partners</h3>
+
+        </section>
+
+
+
+    </footer>
+
+    <script src="scripts/script.js"></script>
+
+</body>
